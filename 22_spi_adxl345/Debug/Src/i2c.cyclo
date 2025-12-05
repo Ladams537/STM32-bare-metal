@@ -1,0 +1,4 @@
+../Src/i2c.c:25:6:I2C1_init	1
+../Src/i2c.c:78:6:I2C1_byteRead	8
+../Src/i2c.c:132:6:I2C1_burstRead	12
+../Src/i2c.c:166:6:I2C1_burstWrite	8

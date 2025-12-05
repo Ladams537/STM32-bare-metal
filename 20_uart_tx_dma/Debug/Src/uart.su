@@ -1,0 +1,9 @@
+/Users/louisadams/STM32CubeIDE/workspace_2.0.0/chip_headers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Src/uart.c:32:5:__io_putchar	16	static
+../Src/uart.c:37:6:dma1_stream6_init	24	static
+../Src/uart.c:89:13:uart_set_baudrate	24	static
+../Src/uart.c:93:17:compute_uart_bd	16	static
+../Src/uart.c:97:6:uart2_rxtx_interrupt_init	8	static
+../Src/uart.c:143:6:uart2_rxtx_init	8	static
+../Src/uart.c:185:6:uart2_read	4	static
+../Src/uart.c:193:6:uart2_write	16	static

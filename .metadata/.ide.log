@@ -1,0 +1,7 @@
+2025-12-05 09:37:38,648 [INFO] Activator:176 - 
+
+
+2025-12-05 09:37:38,654 [INFO] Activator:177 - !SESSION log4j initialized
+2025-12-05 09:37:45,839 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-12-05 10:31:55,778 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-12-05 11:36:34,941 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
