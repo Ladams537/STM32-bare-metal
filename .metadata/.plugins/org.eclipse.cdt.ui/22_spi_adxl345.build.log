@@ -1,0 +1,17 @@
+19:27:59 **** Incremental Build of configuration Debug for project 22_spi_adxl345 ****
+make -j7 all 
+arm-none-eabi-gcc "../Src/adxl345.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -c -I../Inc -I/Users/louisadams/STM32CubeIDE/workspace_2.0.0/chip_headers/CMSIS/Device/ST/STM32F4xx/Include -I/Users/louisadams/STM32CubeIDE/workspace_2.0.0/chip_headers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/adxl345.d" -MT"Src/adxl345.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/adxl345.o"
+arm-none-eabi-gcc -o "22_spi_adxl345.elf" @"objects.list"   -mcpu=cortex-m4 -T"/Users/louisadams/STM32CubeIDE/workspace_2.0.0/22_spi_adxl345/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="22_spi_adxl345.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 22_spi_adxl345.elf
+ 
+arm-none-eabi-size  22_spi_adxl345.elf 
+arm-none-eabi-objdump -h -S 22_spi_adxl345.elf  > "22_spi_adxl345.list"
+   text	   data	    bss	    dec	    hex	filename
+   1780	      0	   1592	   3372	    d2c	22_spi_adxl345.elf
+Finished building: default.size.stdout
+ 
+Finished building: 22_spi_adxl345.list
+ 
+
+19:27:59 Build Finished. 0 errors, 0 warnings. (took 381ms)
+

@@ -1,0 +1,17 @@
+#include "exti.h"
+
+
+#define GPIOCEN			(1U<<2)
+#define SYSCFGEN		(1U<<14)
+
+
+void pc13_exti_init(void) {
+	__disable_irq();
+
+	RCC->AHB1ENR |= GPIOCEN;
+	RCC->APB2ENR |= SYSCFGEN;
+
+	__enable_irq();
+}
+
+

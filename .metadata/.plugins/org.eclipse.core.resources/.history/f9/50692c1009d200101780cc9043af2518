@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdint.h>
+#include "stm32f446xx.h"
+#include <stdio.h>
+#include "uart.h"
+#include "adxl.h"
+
+
+int main(void) {
+	adxl_init();
+
+	while(1) {
+		adxl_read_values(DATA_START_ADDR);
+	}
+}

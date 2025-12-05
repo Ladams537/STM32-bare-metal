@@ -1,0 +1,9 @@
+#include "spi.h"
+
+
+#define SPI1EN			(1U<<12)
+
+
+void spi_gpio_init(void) {
+
+}

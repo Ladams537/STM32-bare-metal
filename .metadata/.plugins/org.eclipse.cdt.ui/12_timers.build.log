@@ -1,0 +1,10 @@
+11:36:32 **** Incremental Build of configuration Debug for project 12_timers ****
+make -j7 all 
+arm-none-eabi-size  12_timers.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5428	     92	   1900	   7420	   1cfc	12_timers.elf
+Finished building: default.size.stdout
+ 
+
+11:36:32 Build Finished. 0 errors, 0 warnings. (took 115ms)
+

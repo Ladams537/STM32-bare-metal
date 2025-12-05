@@ -1,0 +1,12 @@
+#include "exti.h"
+
+void pc13_exti_init(void) {
+	__disable_irq();
+
+
+
+
+	__enable_irq();
+}
+
+

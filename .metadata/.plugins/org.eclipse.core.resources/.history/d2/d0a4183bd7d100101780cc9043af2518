@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdint.h>
+#include "stm32f446xx.h"
+#include <stdio.h>
+#include "uart.h"
+#include "adc.h"
+#include "systick.h"
+#include "tim.h"
+#include "exti.h"
+
+
+int main(void) {
+	pc13_exti_init();
+
+	while(1) {}
+}
+
+void EXTI15_10_IRQHandler(void) {
+
+}
+
+

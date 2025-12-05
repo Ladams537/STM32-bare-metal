@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;21_i2c_adxl345/Src/adcl345.c&apos; to &apos;adxl345.c&apos;" description="Rename resource &apos;adcl345.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Src/adcl345.c" name="adxl345.c" stamp="1764958588108" updateReferences="true"/>
+</session>

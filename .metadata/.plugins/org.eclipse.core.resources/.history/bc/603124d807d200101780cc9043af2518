@@ -1,0 +1,3 @@
+#include "adxl345.h"
+
+#define DEVID_R			0x00

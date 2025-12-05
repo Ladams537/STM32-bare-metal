@@ -1,0 +1,10 @@
+13:04:56 **** Incremental Build of configuration Debug for project 8_uart_rx ****
+make -j7 all 
+arm-none-eabi-size  8_uart_rx.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1148	      0	   1568	   2716	    a9c	8_uart_rx.elf
+Finished building: default.size.stdout
+ 
+
+13:04:56 Build Finished. 0 errors, 0 warnings. (took 112ms)
+

@@ -1,0 +1,33 @@
+#include "spi.h"
+
+
+#define SPI1EN			(1U<<12)
+#define GPIOAEN			(1U<<0)
+
+/*
+ * PA5 -> CLK
+ * PA6 -> MISO
+ * PA7 -> MOSI
+ * PA9 -> Slave Select
+ */
+void spi_gpio_init(void) {
+	// enable clock acccess to GPIOA
+	RCC->AHB1ENR |= GPIOAEN;
+
+	// set PA5, PA6, PA7 to alternate function mode
+	// PA5
+	GPIOA->MODER &= ~(1U<<10);
+	GPIOA->MODER |= (1U<<11);
+
+	// PA6
+	GPIOA->MODER &= ~(1U<<12);
+	GPIOA->MODER |= (1U<<13);
+
+	// PA7
+	GPIOA->MODER &= ~(1U<<14);
+	GPIOA->MODER |= (1U<<15);
+
+	// Set PA9 as output pin
+	GPIOA->MODER |= (1U<<18);
+	GPIOA->MODER &= ~(1U<<19);
+}

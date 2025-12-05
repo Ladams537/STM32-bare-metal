@@ -1,0 +1,13 @@
+#include "stm32f446xx.h"
+
+#define ADC1EN				(1U<<8)
+
+
+
+void pa1_adc_init(void) {
+	// Configure ADC GPIO pin
+	// Enable clock access to GPIOA
+	// Set mode of PA1 to analogue
+	// Configure ADC module
+	// Configure ADC parameters
+}

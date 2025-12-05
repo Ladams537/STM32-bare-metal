@@ -1,0 +1,31 @@
+#include "stm32f446xx.h"
+
+#define GPIOAEN				(1U<<0)
+#define ADC1EN				(1U<<8)
+#define ADC_CH1				(1U<<0)
+#define ADC_SEQ_LEN_1		0x00
+
+
+void pa1_adc_init(void) {
+	// Configure ADC GPIO pin
+
+	// Enable clock access to GPIOA
+	RCC->AHB1ENR |= GPIOAEN;
+
+	// Set mode of PA1 to analogue
+	GPIOA->MODER |= (1U<<2);
+	GPIOA->MODER |= (1U<<3);
+
+	// Configure ADC module
+
+	//Enable clock access to ADC
+	RCC->APB2ENR |= ADC1EN;
+
+	// Conversion sequence start
+	ADC1->SQR3 = ADC_CH1;
+
+	// Conversion sequence length
+	ADC1->SQR1 = ADC_SEQ_LEN_1;
+
+	// Enable ADC module
+}

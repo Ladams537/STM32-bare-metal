@@ -1,0 +1,10 @@
+12:52:58 **** Incremental Build of configuration Debug for project 7_uart_modular ****
+make -j7 all 
+arm-none-eabi-size  7_uart_modular.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5196	     92	   1900	   7188	   1c14	7_uart_modular.elf
+Finished building: default.size.stdout
+ 
+
+12:52:58 Build Finished. 0 errors, 0 warnings. (took 130ms)
+

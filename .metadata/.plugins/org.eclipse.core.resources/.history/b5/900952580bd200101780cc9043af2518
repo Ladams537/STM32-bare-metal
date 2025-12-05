@@ -1,0 +1,15 @@
+#include "spi.h"
+
+
+#define SPI1EN			(1U<<12)
+
+
+/*
+ * PA5 -> CLK
+ * PA6 -> MISO
+ * PA7 -> MOSI
+ * PA9 -> Slave Select
+ */
+void spi_gpio_init(void) {
+
+}
